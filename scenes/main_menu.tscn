@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cm7you7pjqu15"]
+
+[ext_resource type="Script" uid="uid://qpylerxaawjb" path="res://scenes/main_menu.gd" id="1_bqqt6"]
+[ext_resource type="Texture2D" uid="uid://sucu65v1dtjk" path="res://Brown.png" id="1_ekxnf"]
+[ext_resource type="Texture2D" uid="uid://y32c4w46k52t" path="res://cooltext521635047354702.png" id="2_bqqt6"]
+
+[node name="MaimMenu" type="Node2D" unique_id=1468057257]
+script = ExtResource("1_bqqt6")
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=476805471]
+texture_filter = 1
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 1148.0
+offset_bottom = 641.0
+texture = ExtResource("1_ekxnf")
+stretch_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=964919131]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 323.0
+offset_top = 192.0
+offset_right = 776.0
+offset_bottom = 393.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_bqqt6")
+
+[node name="level1" type="Button" parent="." unique_id=1499588423]
+offset_left = 257.0
+offset_top = 404.0
+offset_right = 503.0
+offset_bottom = 495.0
+text = "Level 1"
+
+[node name="level2" type="Button" parent="." unique_id=191271083]
+offset_left = 626.0
+offset_top = 404.0
+offset_right = 877.0
+offset_bottom = 495.0
+text = "Level 2"
+
+[connection signal="pressed" from="level1" to="." method="_on_level_1_pressed"]
+[connection signal="pressed" from="level2" to="." method="_on_level_2_pressed"]
